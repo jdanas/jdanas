@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner.svg" width="100%" alt="Hi, I'm Derek. Research engineer at NTU, Singapore.">
+  <img src="art/banner.svg" width="100%" alt="Hi, I'm Derek. Wannabe engineer at NTU, Singapore. Your mouse skipped 13 reports. I skipped the docs.">
 </p>
 
 <table>
