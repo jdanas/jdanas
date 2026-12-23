@@ -29,6 +29,13 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>Mou Ikkai!</h3>
+      <p>もう一回, "one more time". 8-bit Japanese flashcards for Android and Windows. Not public yet.</p>
+      <img src="art/mouikkai.svg" width="100%" alt="One more time. Three pixel cats dressed as daruma dolls, opening their eyes one at a time.">
+    </td>
+  </tr>
 </table>
 
 <p align="center">More of my work is at <a href="https://dereksans.dev/">dereksans.dev</a>.</p>
