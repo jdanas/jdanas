@@ -9,8 +9,8 @@
       <p>Checks how fast your mouse really polls, and finds worn buttons and wheels. Free for Windows.</p>
       <a href="https://github.com/jdanas/mouseman"><img src="art/mouseman.svg" width="100%" alt="Your mouse skipped 13. A grid of 1,000 squares with 13 missing."></a>
       <p>
-        <a href="https://github.com/jdanas/mouseman/releases/latest"><img src="art/button-download.svg" height="44" alt="Download MouseMan"></a>
-        <a href="https://github.com/jdanas/mouseman"><img src="art/button-code.svg" height="44" alt="View the MouseMan code"></a>
+        <a href="https://github.com/jdanas/mouseman/releases/latest"><img src="art/button-download.svg" height="34" alt="Download MouseMan"></a>
+        <a href="https://github.com/jdanas/mouseman"><img src="art/button-code.svg" height="34" alt="View the MouseMan code"></a>
       </p>
       <p>
         <img src="https://img.shields.io/github/stars/jdanas/mouseman?style=flat-square&label=stars&labelColor=1a1a1a&color=4a4a4a" alt="MouseMan stars">
@@ -22,7 +22,7 @@
       <p>A pocket pet that hatches from an egg and grows as you commit to GitHub. Built with Kotlin for Android.</p>
       <a href="https://github.com/jdanas/octopet"><img src="art/octopet.svg" width="100%" alt="Feed it commits. A pixel octopus next to a commit graph."></a>
       <p>
-        <a href="https://github.com/jdanas/octopet"><img src="art/button-code.svg" height="44" alt="View the OctoPet code"></a>
+        <a href="https://github.com/jdanas/octopet"><img src="art/button-code.svg" height="34" alt="View the OctoPet code"></a>
       </p>
       <p>
         <img src="https://img.shields.io/github/stars/jdanas/octopet?style=flat-square&label=stars&labelColor=1a1a1a&color=4a4a4a" alt="OctoPet stars">
